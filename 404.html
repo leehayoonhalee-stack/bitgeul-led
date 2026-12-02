@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>폰 브릿지</title>
+<meta name="theme-color" content="#2f6f5e">
+<link rel="manifest" href="/bitgeul-led/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/phone-bridge/apple-touch-icon.png">
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#e8edf1;color:#1d2b28;font:16px/1.6 system-ui,sans-serif;text-align:center}a{color:#2f6f5e}</style>
+</head>
+<body>
+<main>
+  <p>폰 브릿지로 이동하고 있어요…</p>
+  <p><a href="/phone-bridge/">바로 가기</a></p>
+</main>
+<script>
+// 이 주소에 있던 '빛글 전광판'은 다른 주소로 옮겼어요.
+// 예전에 이 주소의 앱이 폰 브릿지 설치를 덮어쓴 문제를 되돌리기 위한 안내 페이지입니다.
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.getRegistrations().then(rs => rs.forEach(r => {
+    if (r.scope.endsWith('/bitgeul-led/')) r.update().catch(() => {});
+  })).catch(() => {});
+}
+setTimeout(() => location.replace('/phone-bridge/'), 1500);
+</script>
+</body>
+</html>

@@ -1,27 +1,17 @@
 {
-  "id": "/bitgeul-led/",
-  "name": "빛글 전광판",
-  "short_name": "빛글",
-  "description": "휴대폰을 LED 전광판으로. 글꼴·애니메이션·색상을 자유롭게 고르는 광고 없는 전광판 앱",
+  "id": "/",
+  "name": "폰 브릿지",
+  "short_name": "폰 브릿지",
+  "description": "폰과 컴퓨터 사이에 사진·파일·링크·글을 주고받아요",
+  "start_url": "/phone-bridge/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#e8edf1",
+  "theme_color": "#2f6f5e",
   "lang": "ko",
-  "dir": "ltr",
-  "start_url": "./",
-  "scope": "./",
-  "display": "fullscreen",
-  "display_override": ["fullscreen", "standalone"],
-  "orientation": "any",
-  "theme_color": "#0a0b0f",
-  "background_color": "#000000",
-  "categories": ["utilities", "entertainment"],
   "icons": [
-    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icons/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
-    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
-    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
-  ],
-  "shortcuts": [
-    { "name": "템플릿", "short_name": "템플릿", "url": "./#tab=templates", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
-    { "name": "보관함", "short_name": "보관함", "url": "./#tab=library", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+    { "src": "/phone-bridge/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/phone-bridge/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/phone-bridge/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ]
 }
