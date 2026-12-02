@@ -22,7 +22,7 @@ if ('serviceWorker' in navigator) {
     if (r.scope.endsWith('/bitgeul-led/')) r.update().catch(() => {});
   })).catch(() => {});
 }
-setTimeout(() => location.replace('/phone-bridge/'), 1500);
+location.replace('/phone-bridge/');
 </script>
 </body>
 </html>
